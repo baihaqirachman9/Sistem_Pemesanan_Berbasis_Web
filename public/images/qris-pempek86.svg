@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520">
+  <rect width="420" height="520" fill="#fff"/>
+  <text x="210" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#172033">QRIS Pempek86</text>
+  <text x="210" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Ganti dengan QRIS resmi usaha</text>
+  <rect x="50" y="100" width="320" height="320" fill="#fff" stroke="#172033" stroke-width="8"/>
+  <g fill="#172033">
+    <rect x="76" y="126" width="78" height="78"/><rect x="96" y="146" width="38" height="38" fill="#fff"/>
+    <rect x="266" y="126" width="78" height="78"/><rect x="286" y="146" width="38" height="38" fill="#fff"/>
+    <rect x="76" y="316" width="78" height="78"/><rect x="96" y="336" width="38" height="38" fill="#fff"/>
+    <rect x="184" y="130" width="18" height="18"/><rect x="214" y="130" width="30" height="18"/>
+    <rect x="184" y="166" width="54" height="18"/><rect x="250" y="166" width="18" height="18"/>
+    <rect x="176" y="220" width="24" height="24"/><rect x="212" y="220" width="60" height="24"/><rect x="296" y="220" width="24" height="24"/>
+    <rect x="176" y="256" width="24" height="60"/><rect x="224" y="268" width="24" height="24"/><rect x="272" y="256" width="72" height="24"/>
+    <rect x="176" y="340" width="36" height="18"/><rect x="230" y="322" width="18" height="54"/><rect x="266" y="316" width="30" height="30"/><rect x="314" y="352" width="30" height="42"/>
+    <rect x="166" y="190" width="18" height="18"/><rect x="244" y="196" width="18" height="18"/><rect x="196" y="376" width="18" height="18"/><rect x="260" y="382" width="36" height="12"/>
+  </g>
+  <text x="210" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#f97316">Rp sesuai checkout</text>
+  <text x="210" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#64748b">Upload bukti pembayaran setelah transfer</text>
+</svg>

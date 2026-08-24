@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#fff7ed"/>
+  <circle cx="498" cy="104" r="48" fill="#0f766e" opacity=".16"/>
+  <circle cx="118" cy="378" r="62" fill="#2563eb" opacity=".10"/>
+  <ellipse cx="320" cy="286" rx="210" ry="72" fill="#f97316" opacity=".18"/>
+  <path d="M184 254c50-54 222-84 300-24 42 32 26 92-42 112-92 28-260 2-294-42-12-16 2-32 36-46Z" fill="#f5b15f"/>
+  <path d="M226 240c42-22 154-44 224-8 18 10 14 28-8 34-58 18-180 16-226-4-18-8-14-14 10-22Z" fill="#ffd18b"/>
+  <path d="M214 316c82 32 238 36 314-10" fill="none" stroke="#9a3412" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#c2410c">Pempek86</text>
+</svg>

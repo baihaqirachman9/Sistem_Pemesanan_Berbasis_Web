@@ -1,0 +1,111 @@
+:root {
+    --orange: #f97316;
+    --orange-dark: #c2410c;
+    --ink: #172033;
+    --muted: #667085;
+    --line: #e7eaf0;
+    --soft: #fff7ed;
+    --teal: #0f766e;
+    --blue: #2563eb;
+}
+
+* { letter-spacing: 0; }
+body { color: var(--ink); background: #f8fafc; }
+a { color: var(--orange-dark); text-decoration: none; }
+a:hover { color: var(--orange); }
+svg { width: 18px; height: 18px; vertical-align: -3px; }
+
+.text-orange { color: var(--orange) !important; }
+.btn-orange { --bs-btn-bg: var(--orange); --bs-btn-border-color: var(--orange); --bs-btn-color: #fff; --bs-btn-hover-bg: var(--orange-dark); --bs-btn-hover-border-color: var(--orange-dark); --bs-btn-hover-color: #fff; }
+.btn-outline-orange { --bs-btn-color: var(--orange-dark); --bs-btn-border-color: #fdba74; --bs-btn-hover-bg: var(--orange); --bs-btn-hover-border-color: var(--orange); --bs-btn-hover-color: #fff; }
+.brand-mark { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 8px; background: linear-gradient(135deg, var(--orange), #ef4444); color: #fff; font-weight: 800; box-shadow: 0 10px 24px rgba(249, 115, 22, .24); }
+.brand-mark.lg { width: 54px; height: 54px; font-size: 1.2rem; }
+
+.customer-shell .navbar { box-shadow: 0 8px 24px rgba(15, 23, 42, .04); }
+.nav-link { display: inline-flex; align-items: center; gap: .35rem; }
+.menu-hero { background: linear-gradient(180deg, #fff, var(--soft)); padding: 48px 0 24px; border-bottom: 1px solid #fed7aa; }
+.menu-hero h1 { font-size: clamp(2.2rem, 6vw, 5rem); line-height: .95; font-weight: 900; margin: .4rem 0 .75rem; }
+.menu-hero p { max-width: 620px; color: var(--muted); font-size: 1.1rem; }
+.eyebrow { color: var(--teal); font-weight: 700; text-transform: uppercase; font-size: .8rem; }
+.hero-product { width: 100%; max-height: 340px; object-fit: contain; filter: drop-shadow(0 22px 24px rgba(15, 23, 42, .16)); }
+.search-panel { max-width: 720px; }
+.category-pills { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .85rem; }
+.category-pills a { border: 1px solid #fed7aa; color: var(--orange-dark); background: #fff; padding: .45rem .75rem; border-radius: 999px; font-size: .92rem; }
+.category-pills a.active { background: var(--orange); border-color: var(--orange); color: #fff; }
+
+.product-card, .summary-card, .detail-panel, .payment-panel, .auth-card, .panel, .receipt-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 14px 35px rgba(15, 23, 42, .06); }
+.product-card { overflow: hidden; transition: transform .18s ease, box-shadow .18s ease; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 18px 38px rgba(15, 23, 42, .1); }
+.product-image { display: block; aspect-ratio: 4 / 3; background: #fff7ed; overflow: hidden; }
+.product-image img, .detail-image, .mini-product img { width: 100%; height: 100%; object-fit: cover; }
+.product-desc { min-height: 42px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.detail-image { border-radius: 8px; aspect-ratio: 4 / 3; background: #fff; box-shadow: 0 20px 38px rgba(15, 23, 42, .08); }
+.detail-panel, .summary-card, .payment-panel, .panel { padding: 1.25rem; }
+.section-title { font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem; }
+.mini-product { display: grid; gap: .5rem; color: var(--ink); font-weight: 700; }
+.mini-product img { aspect-ratio: 4 / 3; border-radius: 8px; border: 1px solid var(--line); }
+.empty-state { border: 1px dashed #cbd5e1; border-radius: 8px; padding: 2rem; text-align: center; color: var(--muted); background: #fff; }
+
+.auth-wrap { min-height: calc(100vh - 180px); display: grid; place-items: center; }
+.auth-card { width: min(100%, 440px); padding: 1.5rem; }
+.auth-card.wide { width: min(100%, 760px); }
+
+.cart-row { display: flex; gap: 1rem; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: .85rem; }
+.cart-row > img { width: 96px; height: 96px; border-radius: 8px; object-fit: cover; background: #fff7ed; flex: 0 0 auto; }
+.display-total { color: var(--orange); font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; }
+.countdown-box { width: 104px; min-height: 82px; border-radius: 8px; background: #172033; color: #fff; display: grid; place-items: center; padding: .6rem; }
+.countdown-box span { font-size: 1.5rem; font-weight: 900; }
+.countdown-box small { color: #cbd5e1; margin-top: -.7rem; }
+.qris-wrap { display: grid; place-items: center; margin-top: 1.5rem; }
+.qris-wrap img { width: min(100%, 330px); border: 8px solid #fff; box-shadow: 0 18px 30px rgba(15, 23, 42, .12); }
+.receipt-card { max-width: 460px; padding: 1.5rem; }
+
+.dashboard-shell { min-height: 100vh; background: #f1f5f9; }
+.sidebar { position: fixed; inset: 0 auto 0 0; width: 260px; background: #172033; color: #fff; display: flex; flex-direction: column; gap: 1.5rem; padding: 1.25rem; }
+.sidebar-brand { color: #fff; display: flex; align-items: center; gap: .7rem; font-size: 1.15rem; font-weight: 800; }
+.sidebar-brand:hover { color: #fff; }
+.sidebar-nav { display: grid; gap: .35rem; }
+.sidebar-nav a { color: #cbd5e1; display: flex; align-items: center; gap: .7rem; padding: .7rem .75rem; border-radius: 8px; }
+.sidebar-nav a:hover, .sidebar-nav a.active { background: rgba(255, 255, 255, .1); color: #fff; }
+.dashboard-main { margin-left: 260px; min-height: 100vh; }
+.dashboard-topbar { min-height: 88px; background: #fff; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.5rem; }
+.dashboard-topbar h1 { font-size: 1.35rem; margin: 0; font-weight: 800; }
+.metric-card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; min-height: 112px; display: grid; align-content: center; gap: .45rem; box-shadow: 0 12px 26px rgba(15, 23, 42, .05); }
+.metric-card span { color: var(--muted); font-size: .92rem; }
+.metric-card strong { font-size: 1.35rem; color: var(--ink); overflow-wrap: anywhere; }
+.table-thumb { width: 48px; height: 48px; border-radius: 8px; object-fit: cover; background: #fff7ed; }
+.proof-image, .form-preview { width: 100%; max-height: 340px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.rank-row { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding: .75rem 0; }
+.recommendation { border-left: 4px solid var(--blue); background: #eff6ff; border-radius: 8px; padding: .8rem; margin-bottom: .7rem; }
+.recommendation.stok { border-color: #22c55e; background: #f0fdf4; }
+.recommendation.promo { border-color: #eab308; background: #fefce8; }
+.recommendation.prioritas { border-color: var(--orange); background: #fff7ed; }
+.timeline { display: grid; gap: .75rem; }
+.timeline-item { border-left: 4px solid var(--orange); padding: .75rem 1rem; background: #fff; border-radius: 8px; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.timeline-item p { margin: .25rem 0; color: var(--muted); }
+.timeline-item span { color: #94a3b8; font-size: .85rem; }
+.order-list-item { display: flex; justify-content: space-between; gap: 1rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1rem; color: var(--ink); }
+.order-list-item:hover { border-color: #fdba74; color: var(--ink); }
+
+@media (max-width: 991px) {
+    .sidebar { position: static; width: 100%; min-height: auto; }
+    .dashboard-main { margin-left: 0; }
+    .sidebar-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .dashboard-topbar { align-items: flex-start; }
+}
+
+@media (max-width: 575px) {
+    .menu-hero { padding-top: 28px; }
+    .product-card .p-3 { padding: .75rem !important; }
+    .cart-row { align-items: flex-start; }
+    .cart-row > img { width: 72px; height: 72px; }
+    .sidebar-nav { grid-template-columns: 1fr; }
+    .dashboard-topbar { padding: 1rem; }
+    .panel, .summary-card, .payment-panel, .detail-panel { padding: 1rem; }
+}
+
+@media print {
+    .navbar, footer, .d-print-none { display: none !important; }
+    body { background: #fff; }
+    .receipt-card { box-shadow: none; border: none; }
+}
