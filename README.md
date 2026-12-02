@@ -1,4 +1,3 @@
-<img width="1920" height="940" alt="Screenshot (892)" src="https://github.com/user-attachments/assets/e77b2d55-9ee8-4d00-bf47-ecd85de2c5c8" />
 # Pempek86
 
 Sistem pemesanan makanan fullstack Laravel 11 untuk UMKM Pempek 86 Bojonegoro.
@@ -102,3 +101,17 @@ php artisan schedule:run
 File QRIS demo ada di `public/images/qris-pempek86.svg`. Ganti file tersebut dengan QRIS resmi usaha bila sudah tersedia.
 
 Upload bukti pembayaran dan gambar produk disimpan di disk `public`, sehingga `php artisan storage:link` wajib dijalankan.
+
+Halaman Menu
+<img width="1920" height="940" alt="Screenshot (892)" src="https://github.com/user-attachments/assets/e77b2d55-9ee8-4d00-bf47-ecd85de2c5c8" />
+
+Halaman Pembayaran
+<img width="1920" height="940" alt="Screenshot (894)" src="https://github.com/user-attachments/assets/774634b7-9a5a-4af9-a035-d36529ac7612" />
+
+Halaman Dashboard Kasir
+<img width="1920" height="942" alt="Screenshot (895)" src="https://github.com/user-attachments/assets/8a5945d7-b49b-4848-a29a-e369a8a7677d" />
+
+Halaman Dashboard Owner
+<img width="1920" height="942" alt="Screenshot (897)" src="https://github.com/user-attachments/assets/c7fbd509-088f-4281-8e8b-4d4ed8de6e73" />
+
+
