@@ -1,3 +1,4 @@
+<img width="1920" height="940" alt="Screenshot (892)" src="https://github.com/user-attachments/assets/e77b2d55-9ee8-4d00-bf47-ecd85de2c5c8" />
 # Pempek86
 
 Sistem pemesanan makanan fullstack Laravel 11 untuk UMKM Pempek 86 Bojonegoro.
